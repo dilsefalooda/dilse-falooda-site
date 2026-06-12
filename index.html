@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dil Se Falooda — Falooda Cart &amp; Dessert Catering</title>
+  <meta name="description" content="Dil Se Falooda brings a live falooda cart to your wedding, mehndi, Eid party, or corporate event. Handcrafted rose falooda, kulfi, and desi desserts — served from the heart.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">❀</span>
+        <span class="logo-text">Dil Se <em>Falooda</em></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#story">Our Story</a>
+        <a href="#menu">The Menu</a>
+        <a href="#catering">Catering</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#faq">FAQ</a>
+        <a href="#book" class="btn btn-primary nav-cta">Book the Cart</a>
+      </nav>
+      <a href="#book" class="btn btn-primary header-cta">Book the Cart</a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Falooda Cart &amp; Dessert Catering</p>
+          <h1>Layered with love, <em>served from the heart.</em></h1>
+          <p class="hero-sub">Rose syrup, silky vermicelli, basil seeds, and a crown of kulfi — built glass by glass at your celebration, right before your guests' eyes.</p>
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-primary btn-lg">Book the Cart</a>
+            <a href="#menu" class="btn btn-ghost btn-lg">See the Menu</a>
+          </div>
+          <p class="hero-note">Weddings · Mehndi nights · Eid parties · Corporate events</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 320 420" xmlns="http://www.w3.org/2000/svg" class="falooda-glass">
+            <defs>
+              <linearGradient id="syrup" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e8638c"/>
+                <stop offset="100%" stop-color="#a91b4d"/>
+              </linearGradient>
+              <linearGradient id="milk" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fff6ec"/>
+                <stop offset="100%" stop-color="#ffd9e4"/>
+              </linearGradient>
+              <linearGradient id="scoop" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fffaf2"/>
+                <stop offset="100%" stop-color="#f3d9b8"/>
+              </linearGradient>
+            </defs>
+            <!-- glow -->
+            <ellipse cx="160" cy="390" rx="120" ry="18" fill="#a91b4d" opacity="0.12"/>
+            <!-- glass body -->
+            <path d="M95 110 L110 380 Q110 395 160 395 Q210 395 210 380 L225 110 Z" fill="#fff" opacity="0.35" stroke="#a91b4d" stroke-opacity="0.25" stroke-width="3"/>
+            <!-- rose syrup layer -->
+            <path d="M104 270 L110 380 Q110 392 160 392 Q210 392 210 380 L216 270 Q160 290 104 270 Z" fill="url(#syrup)"/>
+            <!-- milk layer -->
+            <path d="M99 190 L104 272 Q160 292 216 272 L221 190 Q160 208 99 190 Z" fill="url(#milk)"/>
+            <!-- vermicelli strands -->
+            <g stroke="#e8638c" stroke-width="3" stroke-linecap="round" opacity="0.8">
+              <path d="M125 210 q8 18 -2 40"/>
+              <path d="M148 215 q-8 20 4 42"/>
+              <path d="M172 212 q10 18 -2 44"/>
+              <path d="M195 208 q-6 22 2 40"/>
+            </g>
+            <!-- basil seeds -->
+            <g fill="#4a1230" opacity="0.55">
+              <circle cx="120" cy="300" r="3"/><circle cx="140" cy="320" r="3"/>
+              <circle cx="165" cy="305" r="3"/><circle cx="188" cy="325" r="3"/>
+              <circle cx="152" cy="345" r="3"/><circle cx="178" cy="352" r="3"/>
+              <circle cx="128" cy="350" r="3"/><circle cx="198" cy="298" r="3"/>
+            </g>
+            <!-- ice cream scoop -->
+            <circle cx="160" cy="155" r="52" fill="url(#scoop)"/>
+            <path d="M120 140 q12 -14 28 -6 M150 122 q14 -8 26 2 M178 134 q14 -4 20 10" stroke="#e3c194" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <!-- rose syrup drizzle on scoop -->
+            <path d="M132 118 q28 -18 56 0 q8 6 4 16 q-10 -8 -16 2 q-6 -12 -16 -4 q-8 -10 -16 -2 q-6 -10 -12 -12 Z" fill="#a91b4d" opacity="0.85"/>
+            <!-- pistachio bits -->
+            <g fill="#7fa86f">
+              <ellipse cx="138" cy="170" rx="5" ry="3" transform="rotate(-20 138 170)"/>
+              <ellipse cx="170" cy="180" rx="5" ry="3" transform="rotate(15 170 180)"/>
+              <ellipse cx="186" cy="160" rx="5" ry="3" transform="rotate(-30 186 160)"/>
+            </g>
+            <!-- rose petal garnish -->
+            <g fill="#e8638c">
+              <path d="M152 96 q8 -14 16 0 q-8 10 -16 0 Z"/>
+              <path d="M170 100 q10 -10 14 2 q-9 7 -14 -2 Z" opacity="0.8"/>
+            </g>
+            <!-- straw -->
+            <rect x="196" y="58" width="10" height="120" rx="5" fill="#c9963f" transform="rotate(8 201 118)"/>
+            <!-- floating petals -->
+            <g class="petals">
+              <path d="M48 90 q10 -12 18 0 q-9 10 -18 0 Z" fill="#e8638c" opacity="0.5"/>
+              <path d="M268 140 q10 -12 18 0 q-9 10 -18 0 Z" fill="#e8638c" opacity="0.4"/>
+              <path d="M62 250 q8 -10 15 0 q-7 9 -15 0 Z" fill="#c9963f" opacity="0.35"/>
+              <path d="M260 280 q8 -10 15 0 q-7 9 -15 0 Z" fill="#7fa86f" opacity="0.35"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section id="story" class="story reveal">
+      <div class="section-inner narrow">
+        <p class="eyebrow center">Our Story</p>
+        <h2 class="center">“Dil se” means <em>from the heart</em> — and that's exactly how we serve.</h2>
+        <div class="ornament" aria-hidden="true">❧</div>
+        <div class="story-text">
+          <p>Falooda has always been the dessert of celebration in our family. The tall glass that appeared after Eid prayers, the rose-pink treat shared at every wedding, the first thing the kids asked for on a hot summer evening. We grew up watching it being layered — syrup first, then sev, then basil seeds, then the slow pour of chilled milk — and learned that the joy is as much in the making as the eating.</p>
+          <p>Dil Se Falooda began with a simple idea: bring that moment to your celebration. Not tubs of pre-mixed dessert, but a real cart, a real glass, layered fresh in front of your guests. We make our rose syrup, rabri, and falooda sev in small batches, the way they've always been made — slowly, and with intent.</p>
+          <p>Every event we serve is somebody's big day. We treat it that way.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section id="menu" class="menu reveal">
+      <div class="section-inner">
+        <p class="eyebrow center">The Menu</p>
+        <h2 class="center">Signature faloodas, <em>built glass by glass</em></h2>
+        <p class="section-sub center">Every glass starts with house-made rose syrup, hand-cut falooda sev, and basil seeds soaked fresh that morning.</p>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-visual mv-rose" aria-hidden="true"><span>❀</span></div>
+            <h3>Classic Rose Falooda</h3>
+            <p>The one that started it all. Rose syrup, vermicelli, basil seeds, chilled milk, and a scoop of vanilla under a drizzle of malai.</p>
+          </article>
+          <article class="menu-card">
+            <div class="menu-visual mv-kulfi" aria-hidden="true"><span>✦</span></div>
+            <h3>Shahi Kulfi Falooda</h3>
+            <p>Malai kulfi over saffron rabri, crowned with crushed pistachios and dried rose petals. Rich, regal, unforgettable.</p>
+          </article>
+          <article class="menu-card">
+            <div class="menu-visual mv-mango" aria-hidden="true"><span>☀</span></div>
+            <h3>Mango Falooda</h3>
+            <p>Sweet mango purée folded through every layer, finished with mango cubes and a scoop of mango ice cream. Summer in a glass.</p>
+          </article>
+          <article class="menu-card">
+            <div class="menu-visual mv-pista" aria-hidden="true"><span>❦</span></div>
+            <h3>Pista Falooda</h3>
+            <p>For the pistachio lovers — pistachio kulfi, pistachio crumble, and a whisper of cardamom over the classic base.</p>
+          </article>
+          <article class="menu-card">
+            <div class="menu-visual mv-shots" aria-hidden="true"><span>✧</span></div>
+            <h3>Mini Falooda Shots</h3>
+            <p>The full falooda experience in a passed mini glass — perfect for cocktail hours, dessert tables, and corporate receptions.</p>
+          </article>
+          <article class="menu-card">
+            <div class="menu-visual mv-seasonal" aria-hidden="true"><span>✺</span></div>
+            <h3>Seasonal Special</h3>
+            <p>A rotating creation from our cart — think Kashmiri chai falooda in winter, fresh strawberry in spring. Ask what's pouring.</p>
+          </article>
+        </div>
+        <div class="center-cta">
+          <a href="#book" class="btn btn-primary">Book the Cart for Your Event</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATERING ============ -->
+    <section id="catering" class="catering reveal">
+      <div class="section-inner">
+        <div class="catering-grid">
+          <div class="catering-copy">
+            <p class="eyebrow light">Catering &amp; Events</p>
+            <h2>The cart comes to <em>you</em></h2>
+            <p>A Dil Se booking isn't dessert dropped at the door — it's a live station. Our cart arrives dressed for your event, and our team layers each glass to order while your guests watch the rose syrup swirl.</p>
+            <ul class="catering-list">
+              <li><strong>Weddings &amp; valimas</strong> — an elegant dessert moment between dinner and dancing.</li>
+              <li><strong>Mehndi &amp; dholki nights</strong> — vibrant glasses that match the energy (and the decor).</li>
+              <li><strong>Eid &amp; family gatherings</strong> — the tradition, served the traditional way.</li>
+              <li><strong>Birthdays &amp; baby showers</strong> — a sweet centerpiece guests talk about for weeks.</li>
+              <li><strong>Corporate events</strong> — a dessert station your team has definitely never had at the office.</li>
+            </ul>
+          </div>
+          <div class="catering-included">
+            <h3>Every booking includes</h3>
+            <ul>
+              <li>The full cart setup, styled and garnished</li>
+              <li>Uniformed staff serving throughout your event</li>
+              <li>Your choice of faloodas from our menu</li>
+              <li>Glassware, spoons, straws &amp; napkins</li>
+              <li>Setup and cleanup — we leave it spotless</li>
+              <li>A menu sign customized with your names or event</li>
+            </ul>
+            <a href="#book" class="btn btn-gold">Check Your Date</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section id="why" class="why reveal">
+      <div class="section-inner narrow">
+        <p class="eyebrow center">Why Dil Se</p>
+        <h2 class="center">What makes our glasses <em>worth the line</em></h2>
+        <ol class="why-list">
+          <li>
+            <span class="why-num">01</span>
+            <div>
+              <h3>Made from scratch, always</h3>
+              <p>Our rose syrup, rabri, and falooda sev are made in small batches — never from a bottle, never from a mix. You can taste the difference in the first spoonful.</p>
+            </div>
+          </li>
+          <li>
+            <span class="why-num">02</span>
+            <div>
+              <h3>A live experience, not just a dessert</h3>
+              <p>Each glass is layered to order at the cart. The pour, the swirl, the garnish — it's a little performance your guests gather around.</p>
+            </div>
+          </li>
+          <li>
+            <span class="why-num">03</span>
+            <div>
+              <h3>Your event, your menu</h3>
+              <p>We tailor flavors, garnishes, and even glass colors to your theme. Pink and gold mehndi? Ivory wedding? The cart dresses for the occasion.</p>
+            </div>
+          </li>
+          <li>
+            <span class="why-num">04</span>
+            <div>
+              <h3>Presentation that earns its photos</h3>
+              <p>Tall glasses, rose petals, pistachio dust, golden straws — every serving is styled to end up on someone's story. We're happy to be tagged.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="gallery reveal">
+      <div class="section-inner">
+        <p class="eyebrow center">From the Cart</p>
+        <h2 class="center">A taste of <em>@dilsefalooda</em></h2>
+        <p class="section-sub center">Follow along for fresh pours, event nights, and seasonal specials.</p>
+        <div class="insta-grid" aria-label="Instagram-style gallery">
+          <a href="https://instagram.com/dilsefalooda" target="_blank" rel="noopener" class="insta-tile t-rose"><span class="tile-icon">❀</span><span class="tile-caption">The classic rose pour</span></a>
+          <a href="https://instagram.com/dilsefalooda" target="_blank" rel="noopener" class="insta-tile t-berry"><span class="tile-icon">✦</span><span class="tile-caption">Mehndi night, glass in hand</span></a>
+          <a href="https://instagram.com/dilsefalooda" target="_blank" rel="noopener" class="insta-tile t-gold"><span class="tile-icon">✺</span><span class="tile-caption">Kulfi crowns &amp; gold straws</span></a>
+          <a href="https://instagram.com/dilsefalooda" target="_blank" rel="noopener" class="insta-tile t-pista"><span class="tile-icon">❦</span><span class="tile-caption">Pistachio dust, always</span></a>
+          <a href="https://instagram.com/dilsefalooda" target="_blank" rel="noopener" class="insta-tile t-cream"><span class="tile-icon">✧</span><span class="tile-caption">Mini shots for the cocktail hour</span></a>
+          <a href="https://instagram.com/dilsefalooda" target="_blank" rel="noopener" class="insta-tile t-deep"><span class="tile-icon">☾</span><span class="tile-caption">The cart, dressed for a wedding</span></a>
+        </div>
+        <div class="center-cta">
+          <a href="https://instagram.com/dilsefalooda" target="_blank" rel="noopener" class="btn btn-ghost">Follow @dilsefalooda</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section id="testimonials" class="testimonials reveal">
+      <div class="section-inner">
+        <p class="eyebrow light center">Kind Words</p>
+        <h2 class="center light-h">From the hosts <em>we've served</em></h2>
+        <div class="testimonial-grid">
+          <blockquote class="testimonial">
+            <p>“The falooda cart was the most talked-about part of our valima. Guests were lining up for seconds before the first round was even done. The rose falooda tasted exactly like my nani used to make it.”</p>
+            <footer>— Ayesha &amp; Hamza, <span>wedding valima</span></footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“They matched the glasses and garnish to our mehndi colors without us even asking. The cart looked like part of the decor. Beautiful, delicious, and so easy to work with.”</p>
+            <footer>— Sana R., <span>mehndi night</span></footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“We booked the mini falooda shots for our company's Eid celebration and they disappeared in twenty minutes. Half the office had never tried falooda — now they ask when the cart is coming back.”</p>
+            <footer>— Daniel M., <span>corporate Eid event</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="faq reveal">
+      <div class="section-inner narrow">
+        <p class="eyebrow center">Good to Know</p>
+        <h2 class="center">Questions, <em>answered</em></h2>
+        <div class="faq-list">
+          <details>
+            <summary>Where do you serve?</summary>
+            <p>We bring the cart anywhere within our local service area — banquet halls, backyards, offices, and community centers alike. For venues further out, a small travel fee may apply; just mention your location in the booking form and we'll confirm.</p>
+          </details>
+          <details>
+            <summary>How far in advance should I book?</summary>
+            <p>For weddings and weekend events, 4–6 weeks ahead is ideal — peak season dates go quickly. For smaller gatherings we can sometimes accommodate shorter notice, so it's always worth asking.</p>
+          </details>
+          <details>
+            <summary>How is pricing structured?</summary>
+            <p>Pricing is based on guest count, serving duration, and your menu selections. Once you send a booking request we'll reply with a clear, itemized quote — no surprises, no hidden fees.</p>
+          </details>
+          <details>
+            <summary>Is there a minimum guest count?</summary>
+            <p>Our standard cart bookings start at 50 guests. Hosting something more intimate? Ask about our mini falooda shot trays — they work beautifully for smaller gatherings.</p>
+          </details>
+          <details>
+            <summary>Can you accommodate dietary needs?</summary>
+            <p>Yes. All our faloodas are vegetarian and made with halal-certified ingredients. We offer eggless ice cream options and can prepare nut-free glasses on request — just let us know when booking.</p>
+          </details>
+          <details>
+            <summary>Do you serve indoors and outdoors?</summary>
+            <p>Both! The cart is self-contained and just needs a level spot and access to a standard power outlet. For outdoor events we recommend a shaded or covered area to keep everything perfectly chilled.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section id="book" class="booking reveal">
+      <div class="section-inner narrow">
+        <p class="eyebrow center">Book the Cart</p>
+        <h2 class="center">Let's make your event <em>the sweetest one yet</em></h2>
+        <p class="section-sub center">Tell us about your celebration and we'll get back to you within 24 hours with availability and a quote.</p>
+
+        <!-- To receive submissions by email, create a free Formspree form and set:
+             action="https://formspree.io/f/YOUR_FORM_ID" method="POST" -->
+        <form id="booking-form" class="booking-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <span class="error-msg" aria-live="polite"></span>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+              <span class="error-msg" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <span class="error-msg" aria-live="polite"></span>
+            </div>
+            <div class="form-field">
+              <label for="event-date">Event Date *</label>
+              <input type="date" id="event-date" name="event-date" required>
+              <span class="error-msg" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="event-type">Event Type *</label>
+              <select id="event-type" name="event-type" required>
+                <option value="" selected disabled>Choose your celebration…</option>
+                <option>Wedding / Valima</option>
+                <option>Mehndi / Dholki</option>
+                <option>Eid Gathering</option>
+                <option>Birthday / Baby Shower</option>
+                <option>Corporate Event</option>
+                <option>Other</option>
+              </select>
+              <span class="error-msg" aria-live="polite"></span>
+            </div>
+            <div class="form-field">
+              <label for="guest-count">Guest Count *</label>
+              <input type="number" id="guest-count" name="guest-count" min="1" inputmode="numeric" required>
+              <span class="error-msg" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="location">Event Location *</label>
+            <input type="text" id="location" name="location" placeholder="Venue name or neighbourhood" required>
+            <span class="error-msg" aria-live="polite"></span>
+          </div>
+          <div class="form-field">
+            <label for="message">Anything else we should know?</label>
+            <textarea id="message" name="message" rows="4" placeholder="Theme colors, favorite flavors, timing, dietary needs…"></textarea>
+            <span class="error-msg" aria-live="polite"></span>
+          </div>
+          <p id="form-alert" class="form-alert" role="alert" hidden>
+            Oh no — your request couldn't be sent just now. Please try again in a moment,
+            or reach us directly at <a href="mailto:hello@dilsefalooda.com">hello@dilsefalooda.com</a>
+            or by DM <a href="https://instagram.com/dilsefalooda" target="_blank" rel="noopener">@dilsefalooda</a>.
+            We'd hate to miss your event!
+          </p>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Send Booking Request</button>
+        </form>
+
+        <div id="form-success" class="form-success" hidden>
+          <div class="success-mark" aria-hidden="true">❀</div>
+          <h3>Thank you — your request is in!</h3>
+          <p>We'll be in touch within 24 hours, dil se. Keep an eye on your inbox (and your phone) — your falooda moment is on its way.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="site-footer">
+    <div class="section-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="logo-text footer-logo">Dil Se <em>Falooda</em></p>
+          <p>Falooda cart &amp; dessert catering for weddings, mehndis, Eid parties, and every celebration in between. Layered with love, served from the heart.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul>
+            <li><a href="mailto:hello@dilsefalooda.com">hello@dilsefalooda.com</a></li>
+            <li><a href="https://instagram.com/dilsefalooda" target="_blank" rel="noopener">@dilsefalooda on Instagram</a></li>
+            <li>DM us anytime — we reply fast</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Good to Know</h4>
+          <ul>
+            <li>Booking 4–6 weeks ahead recommended</li>
+            <li>Evenings &amp; weekends, year-round</li>
+            <li>Halal · vegetarian · nut-free options</li>
+          </ul>
+        </div>
+        <div class="footer-cta">
+          <h4>Ready when you are</h4>
+          <a href="#book" class="btn btn-primary">Book the Cart</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Dil Se Falooda. Made with rose syrup &amp; love.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
