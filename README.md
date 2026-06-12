@@ -48,30 +48,21 @@ When you update the site later, just drag the folder onto the same site's **Depl
 
 > **Avoid Netlify Forms** for this site: it's free for 100 submissions/month, but beyond that each submission consumes the same credits that keep your site online — heavy form traffic could pause the whole site. Formspree keeps the form completely separate from hosting.
 
-## Activate the booking form (Formspree Free)
+## Booking form (Formspree Free) — already active
 
-The form is **already wired** for Formspree — it just needs your endpoint:
+The form is **live**, connected to Formspree endpoint `https://formspree.io/f/xbdepjqr`. Submissions arrive at the email address configured in your [Formspree dashboard](https://formspree.io/forms).
 
-1. Sign up free at [formspree.io](https://formspree.io) (no card needed).
-2. Click **+ New form**, name it "Booking Requests", and set the email where you want submissions sent.
-3. Copy the form's endpoint URL — it looks like `https://formspree.io/f/abcd1234`.
-4. Open `script.js`, find this line near the middle (look for "Booking form"):
-   ```js
-   const FORM_ENDPOINT = "";
-   ```
-   and paste your URL between the quotes:
-   ```js
-   const FORM_ENDPOINT = "https://formspree.io/f/abcd1234";
-   ```
-5. Re-deploy (drag the folder onto Netlify again). Booking requests now arrive in your email inbox.
+How it's wired:
 
-**Until you do this, the form runs in demo mode** — it validates and shows the thank-you message, but nothing is sent. Don't go live without setting the endpoint.
+- `script.js` submits via fetch to `FORM_ENDPOINT` (top of the "Booking form" section) and shows the inline thank-you panel.
+- The `<form>` tag's `action` attribute points at the same endpoint, so the form still works even if JavaScript fails to load.
+- A hidden `_subject` field sets the email subject line; a hidden `_gotcha` honeypot field silently filters spam bots.
+- If sending fails (network hiccup, or you've passed 50 submissions that month), the visitor sees a fallback message with your email and Instagram so the lead isn't lost.
 
-If sending ever fails (network hiccup, or you've passed 50 submissions that month), the visitor sees a message with your email and Instagram so the lead isn't lost.
+**To change where submissions go:** update the email in your Formspree dashboard (no code change needed). **To switch to a different form/endpoint:** update both `FORM_ENDPOINT` in `script.js` and the `action` attribute in `index.html`, then re-deploy.
 
 ## Placeholders to replace before going live
 
-- **Form endpoint** — `FORM_ENDPOINT` in `script.js` (see above). The most important one.
 - **Email address** — `hello@dilsefalooda.com` appears in the footer and in the form's fallback message; replace with your real email (search `index.html`).
 - **Phone** — none listed yet (footer points to Instagram DMs); add one to the footer if you want calls.
 - **Service area** — the FAQ says "our local service area"; name your real city/region for trust and SEO.

@@ -327,9 +327,12 @@
         <h2 class="center">Let's make your event <em>the sweetest one yet</em></h2>
         <p class="section-sub center">Tell us about your celebration and we'll get back to you within 24 hours with availability and a quote.</p>
 
-        <!-- To receive submissions by email, create a free Formspree form and set:
-             action="https://formspree.io/f/YOUR_FORM_ID" method="POST" -->
-        <form id="booking-form" class="booking-form" novalidate>
+        <!-- Submissions go to Formspree (free plan). The action attribute is a
+             no-JS fallback; script.js normally submits via fetch with the same
+             endpoint and shows the inline thank-you panel. -->
+        <form id="booking-form" class="booking-form" action="https://formspree.io/f/xbdepjqr" method="POST">
+          <input type="hidden" name="_subject" value="New booking request — Dil Se Falooda 🌹">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-row">
             <div class="form-field">
               <label for="name">Your Name *</label>

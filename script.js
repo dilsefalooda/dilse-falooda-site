@@ -53,15 +53,18 @@ faqItems.forEach((item) => {
 });
 
 // ---------- Booking form ----------
-// Paste your Formspree endpoint here to receive submissions by email,
-// e.g. "https://formspree.io/f/abcd1234" (free at formspree.io — 50/month).
-// While this is empty the form runs in DEMO MODE: it validates and shows
-// the thank-you message but does NOT send the submission anywhere.
-const FORM_ENDPOINT = "";
+// Formspree endpoint (free plan — 50 submissions/month). If this is ever
+// emptied the form falls back to DEMO MODE: it validates and shows the
+// thank-you message but does NOT send the submission anywhere.
+const FORM_ENDPOINT = "https://formspree.io/f/xbdepjqr";
 
 const form = document.getElementById("booking-form");
 const successPanel = document.getElementById("form-success");
 const formAlert = document.getElementById("form-alert");
+
+// With JS running, our validation handles UX; without JS, the browser's
+// native validation + the form's action attribute still reach Formspree.
+form.setAttribute("novalidate", "");
 
 const friendlyErrors = {
   name: "We'd love to know your name!",
@@ -117,7 +120,11 @@ function validateField(field) {
   return true;
 }
 
-const fields = form.querySelectorAll("input, select, textarea");
+// Only visible, labeled fields — excludes Formspree's hidden _subject and
+// _gotcha honeypot inputs, which must never be validated or flagged.
+const fields = form.querySelectorAll(
+  ".form-field input, .form-field select, .form-field textarea"
+);
 
 fields.forEach((field) => {
   field.addEventListener("blur", () => validateField(field));
